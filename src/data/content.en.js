@@ -49,6 +49,32 @@ export const journey = [
 export const projects = [
    
   {
+    title: "DemocraPulse — Hi!ckathon #7, AI & Democracy",
+    status: { label: "Hackathon · Nov. 2026", tone: "early" },
+    description:
+      "Team project built during Hi! PARIS's Hi!ckathon #7, on the theme of AI & Democracy. I designed the analysis of 1.24 million parliamentary speeches (France, United Kingdom, United States): measuring anger with AI and comparing it before and after 16 major events. I also contributed to the emotion model built without labeled data (exploratory analysis and first baselines).",
+    facts: [
+      ["Data", "1.24M speeches · 3 countries"],
+      ["Result", "Most events have little effect; divisive ones drive anger up"],
+      ["Stack", "Python · scikit-learn · Transformers"],
+    ],
+    repo: "https://github.com/EyaWal/democrapulse-ai-democracy-hackathon",
+    demo: "https://paulin-rosset.github.io/DemocraPulse/#question",
+  },
+  {
+    title: "AI & Critical Thinking — Spark MLlib Pipeline",
+    status: { label: "Completed", tone: "early" },
+    description:
+      "Individual academic project: do AI usage habits go hand in hand with critical thinking? A PySpark pipeline built on a public survey of 51,352 Vietnamese high school students, from data preparation to the comparison of three MLlib models tracked in MLflow. The results describe associations, not causes.",
+    facts: [
+      ["Data", "51,352 students · 67 variables"],
+      ["Best model", "GBT · AUC 0.79"],
+      ["Stack", "PySpark · MLlib · MLflow"],
+    ],
+    repo: "https://github.com/EyaWal/ia-esprit-critique-spark-project",
+    demo: "",
+  },
+  {
     title: "AI EcoLens — AI Performance & Energy Efficiency",
     status: { label: "Completed · V1", tone: "early" },
     description:
@@ -73,6 +99,19 @@ export const projects = [
       ["Domain", "Machine Learning · MLOps"],
     ],
     repo: "https://github.com/EyaWal/olist-mlops-pipeline",
+    demo: "",
+  },
+  {
+    title: "Semantic Search with ChromaDB",
+    status: { label: "Completed", tone: "early" },
+    description:
+      "Academic project: a search engine that retrieves documents by meaning rather than by keywords, over 40 articles about The Lord of the Rings. Compares two text chunking strategies and two embedding models on 10 annotated questions.",
+    facts: [
+      ["Corpus", "40 articles · 10 annotated questions"],
+      ["Result", "Precision of 0.65 with MPNet vs. 0.42 with MiniLM (k=5, fixed-size chunking)"],
+      ["Stack", "Python · ChromaDB · Sentence Transformers"],
+    ],
+    repo: "https://github.com/EyaWal/recherche-semantique-chromadb",
     demo: "",
   },
   {
@@ -127,6 +166,7 @@ export const skills = [
       { name: "Hadoop / HDFS", level: "practiced", description: "Distributed storage and file processing." },
       { name: "Autosys", level: "practiced", description: "Job scheduling and data flow monitoring." },
       { name: "Docker", level: "learning", description: "Exploring containerization through personal projects." },
+      { name: "Apache Spark", level: "learning", description: "Distributed data processing with PySpark in an academic project." },
     ],
   },
   {
@@ -138,6 +178,7 @@ export const skills = [
       { name: "NumPy", level: "practiced", description: "Numerical computing and simulations." },
       { name: "ETL", level: "practiced", description: "Data extraction, transformation, and preparation." },
       { name: "Data Warehousing", level: "learning", description: "Medallion architecture and dimensional modeling in a personal project." },
+      { name: "DuckDB", level: "learning", description: "Analytical SQL queries in the AI EcoLens project pipeline." },
     ],
   },
   {
@@ -150,6 +191,7 @@ export const skills = [
       { name: "Transformers", level: "learning", description: "Exploring language model architectures." },
       { name: "MLflow", level: "learning", description: "Experiment tracking and ML lifecycle management." },
       { name: "MLOps", level: "learning", description: "Exploring ML production and deployment practices." },
+      { name: "ChromaDB", level: "learning", description: "Vector database for semantic search." },
     ],
   },
   {

@@ -56,6 +56,32 @@ export const journey = [
 export const projects = [
 
   {
+    title: "DemocraPulse — Hi!ckathon #7, IA & Démocratie",
+    status: { label: "Hackathon · Nov. 2026", tone: "early" },
+    description:
+      "Projet réalisé en équipe lors du Hi!ckathon #7 de Hi! PARIS, sur le thème IA & Démocratie. J'ai conçu l'analyse de 1,24 million de discours parlementaires (France, Royaume-Uni, États-Unis) : mesure de la colère par IA et comparaison avant/après 16 événements majeurs. J'ai aussi contribué au modèle d'émotion sans données étiquetées (analyse exploratoire et premières baselines).",
+    facts: [
+      ["Données", "1,24 M de discours · 3 pays"],
+      ["Résultat", "La plupart des événements ont peu d'effet ; ceux qui divisent font monter la colère"],
+      ["Technologies", "Python · scikit-learn · Transformers"],
+    ],
+    repo: "https://github.com/EyaWal/democrapulse-ai-democracy-hackathon",
+    demo: "https://paulin-rosset.github.io/DemocraPulse/#question",
+  },
+  {
+    title: "IA & esprit critique — Pipeline Spark MLlib",
+    status: { label: "Terminé", tone: "early" },
+    description:
+      "Projet académique individuel : les habitudes d'usage de l'IA vont-elles de pair avec l'esprit critique ? Pipeline PySpark sur une enquête publique de 51 352 lycéens vietnamiens, de la préparation des données à la comparaison de trois modèles MLlib suivis dans MLflow. Les résultats décrivent des associations, pas des causes.",
+    facts: [
+      ["Données", "51 352 lycéens · 67 variables"],
+      ["Meilleur modèle", "GBT · AUC 0,79"],
+      ["Technologies", "PySpark · MLlib · MLflow"],
+    ],
+    repo: "https://github.com/EyaWal/ia-esprit-critique-spark-project",
+    demo: "",
+  },
+  {
     title: "AI EcoLens — Performance et efficacité énergétique de l'IA",
     status: { label: "Terminé · V1", tone: "early" },
     description:
@@ -80,6 +106,19 @@ export const projects = [
       ["Domaine", "Machine Learning · MLOps"],
     ],
     repo: "https://github.com/EyaWal/olist-mlops-pipeline",
+    demo: "",
+  },
+  {
+    title: "Recherche sémantique avec ChromaDB",
+    status: { label: "Terminé", tone: "early" },
+    description:
+      "Projet académique : un moteur qui retrouve des documents par le sens plutôt que par mots-clés, sur 40 articles consacrés au Seigneur des Anneaux. Comparaison de deux façons de découper les textes et de deux modèles d'embeddings sur 10 questions annotées.",
+    facts: [
+      ["Corpus", "40 articles · 10 questions annotées"],
+      ["Résultat", "Précision de 0,65 avec MPNet, contre 0,42 avec MiniLM (k=5, découpage fixe)"],
+      ["Technologies", "Python · ChromaDB · Sentence Transformers"],
+    ],
+    repo: "https://github.com/EyaWal/recherche-semantique-chromadb",
     demo: "",
   },
   {
@@ -135,6 +174,7 @@ export const skills = [
       { name: "Hadoop / HDFS", level: "practiced", description: "Stockage distribué et traitement de fichiers." },
       { name: "Autosys", level: "practiced", description: "Ordonnancement de traitements et suivi de flux." },
       { name: "Docker", level: "learning", description: "Conteneurisation, explorée dans mes projets personnels." },
+      { name: "Apache Spark", level: "learning", description: "Traitement de données distribué avec PySpark, dans un projet académique." },
     ],
   },
   {
@@ -146,6 +186,7 @@ export const skills = [
       { name: "NumPy", level: "practiced", description: "Calcul numérique et simulations." },
       { name: "ETL", level: "practiced", description: "Extraction, transformation et préparation de données." },
       { name: "Data Warehousing", level: "learning", description: "Architecture Medallion et modélisation dimensionnelle dans un projet personnel." },
+      { name: "DuckDB", level: "learning", description: "Requêtes SQL analytiques dans le pipeline du projet AI EcoLens." },
     ],
   },
   {
@@ -158,6 +199,7 @@ export const skills = [
       { name: "Transformers", level: "learning", description: "Architectures de modèles de langage en cours d'exploration." },
       { name: "MLflow", level: "learning", description: "Suivi des expérimentations et gestion du cycle de vie ML." },
       { name: "MLOps", level: "learning", description: "Pratiques d'industrialisation des modèles ML." },
+      { name: "ChromaDB", level: "learning", description: "Base vectorielle pour la recherche sémantique." },
     ],
   },
   {

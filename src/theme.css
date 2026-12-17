@@ -1,0 +1,121 @@
+/* Couleurs du site. Pour changer de palette : remplace le bloc actif par un des deux blocs en commentaire. */
+
+/* Palette A : Vert net */
+:root:root {
+  --moss-deep: #0a110d;
+  --moss: #0e1712;
+  --moss-line: #466553;
+  --paper: #f8f5e8;
+  --paper-dim: #d3dccd;
+  --sage: #a9eba3;
+  --learning: #f2d57e;
+  color-scheme: dark;
+}
+
+/*
+Palette B : Nuit et ambre
+:root:root {
+  --moss-deep: #0a101d;
+  --moss: #0e1627;
+  --moss-line: #465878;
+  --paper: #f6f3ea;
+  --paper-dim: #cdd5e4;
+  --sage: #ffc56e;
+  --learning: #9fd8ff;
+  color-scheme: dark;
+}
+*/
+
+/*
+Palette C : Papier clair
+:root:root {
+  --moss-deep: #fffdf5;
+  --moss: #f5f1e3;
+  --moss-line: #b3ad95;
+  --paper: #141d17;
+  --paper-dim: #36443a;
+  --sage: #1b6336;
+  --learning: #7d4c00;
+  color-scheme: light;
+}
+*/
+
+/* Effet écran : lignes moins marquées pour que le texte reste net */
+.window.window::after {
+  opacity: 0.35;
+}
+
+/* Arbre de compétences : reprend les couleurs du site */
+.skill-tree.skill-tree {
+  --tree-green: var(--paper);
+  --tree-muted: var(--paper-dim);
+  --tree-border: var(--moss-line);
+  --tree-yellow: var(--learning);
+  background: var(--moss-deep);
+}
+.skill-tree .tree-online,
+.skill-tree .branch-icon {
+  color: var(--sage);
+}
+.skill-tree .tree-root span {
+  background: color-mix(in srgb, var(--sage) 20%, var(--moss-deep));
+  border-color: var(--sage);
+}
+.skill-tree .tree-branch,
+.skill-tree .tree-leaves,
+.skill-tree .tree-detail,
+.skill-tree .tree-skill {
+  background: color-mix(in srgb, var(--sage) 6%, var(--moss-deep));
+  border-color: var(--moss-line);
+}
+.skill-tree .tree-skill,
+.skill-tree .tree-detail strong {
+  color: var(--paper);
+}
+.skill-tree .tree-detail p {
+  color: var(--paper-dim);
+}
+.skill-tree .tree-branch:not(.active) {
+  opacity: 1;
+}
+.skill-tree .tree-branch:hover,
+.skill-tree .tree-branch.active,
+.skill-tree .tree-skill:hover,
+.skill-tree .tree-skill.active {
+  background: color-mix(in srgb, var(--sage) 24%, var(--moss-deep));
+  border-color: var(--sage);
+  box-shadow: none;
+}
+.skill-tree .tree-skill.learning {
+  color: var(--learning);
+  border-color: color-mix(in srgb, var(--learning) 55%, var(--moss-deep));
+}
+.skill-tree .tree-skill.learning:hover,
+.skill-tree .tree-skill.learning.active {
+  background: color-mix(in srgb, var(--learning) 20%, var(--moss-deep));
+  border-color: var(--learning);
+}
+.skill-tree .detail-practiced {
+  color: var(--sage);
+}
+.skill-tree .detail-learning {
+  color: var(--learning);
+}
+.skill-tree .tree-trunk,
+.skill-tree .tree-connector {
+  background: var(--moss-line);
+}
+.skill-tree .tree-path {
+  stroke: var(--moss-line);
+}
+.skill-tree .branch-path {
+  opacity: 1;
+}
+.skill-tree .branch-path.selected,
+.skill-tree .tree-path.trunk {
+  stroke: var(--sage);
+  filter: none;
+}
+.skill-tree .tree-legend {
+  color: var(--paper-dim);
+}
